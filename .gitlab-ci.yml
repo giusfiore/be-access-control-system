@@ -1,0 +1,15 @@
+variables:
+  DOCKER_IMAGE_GROUP: "host-app"
+  DOCKER_IMAGE_NAME: "access-control-system"
+  DOCKER_IMAGE_REPOSITORY_NAME: "azcrnorthch001"
+  DOCKER_IMAGE_REPOSITORY: "$DOCKER_IMAGE_REPOSITORY_NAME.azurecr.io"
+  K8S_DEPLOYMENT_TO_RESTART: "access-control-system"
+  MAVEN_ARTIFACT_PATH: "target/*.jar"
+  MICROSERVICE_TYPE: "springbootms"
+  MICROSERVICE_NAME: "acs"
+
+#Include job from root folder
+include:
+  - project: 'host-app-crew-mobile-app/devops'
+    file: 'java-springboot-pipelines.yml'
+    ref: 'master'

@@ -1,0 +1,41 @@
+domain: https://hostapp-api.uat.pelago.msccruises.com
+
+logging:
+  level:
+    root: info
+    com.msccruises.host.app: debug
+
+################
+### HOST APP ###
+################
+host-app:
+  swagger:
+    enabled: false
+  environment: uat
+
+  notification:
+    mail:
+      mail-templates:
+        - id: "verification-code"
+          subject-file-name: "verification-code/subject.ftlh"
+          body-file-name: "verification-code/body.ftlh"
+        - id: "wrong-birthdate"
+          subject-file-name: "wrong-birthdate/subject.ftlh"
+          body-file-name: "wrong-birthdate/body.ftlh"
+          static-recipients:
+            - "amrito.verrelli@emeal.nttdata.com"
+            - "giosolimene5@gmail.com"
+            - "praffaele420@gmail.com"
+
+spring:
+  quartz:
+    overwrite-existing-jobs: true
+    job-store-type: jdbc
+    jdbc:
+      initialize-schema: never
+    properties:
+      org.quartz.jobStore.driverDelegateClass: org.quartz.impl.jdbcjobstore.MSSQLDelegate
+      org.quartz.jobStore.isClustered: true
+      org.quartz.jobStore.clusterCheckinInterval: 20000
+      org.quartz.jobStore.tablePrefix: QRTZ_
+      org.quartz.scheduler.instanceId: ${HOSTNAME}

@@ -1,0 +1,1774 @@
+[
+    {
+        "name": "Dashboard",
+        "key": "kpi",
+        "id": "9172365c-3ce2-403b-84d8-9d1ffffa6e2e",
+        "resources": [
+            {
+                "name": "Metrics",
+                "key": "metrics",
+                "id": "a1d39559-f2b8-4ba6-a866-cff3da8c15fd",
+                "type": "CONTENT",
+                "grants": [
+                    "edit"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "edit"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Total users",
+                "key": "075fee4b-3775-4835-b62f-98a171217c7e",
+                "id": "075fee4b-3775-4835-b62f-98a171217c7e",
+                "type": "KPI",
+                "grants": [
+                    "view"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Active users",
+                "key": "a50e23c9-d82e-44d2-90fe-70edfbaefa88",
+                "id": "a50e23c9-d82e-44d2-90fe-70edfbaefa88",
+                "type": "KPI",
+                "grants": [
+                    "view"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Not signed-up users",
+                "key": "b343bbe5-b816-4225-b948-62f75aa4d6ca",
+                "id": "b343bbe5-b816-4225-b948-62f75aa4d6ca",
+                "type": "KPI",
+                "grants": [
+                    "view"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Non active users",
+                "key": "d8bdba34-0ac8-4c34-b8cd-5d1545ba50ff",
+                "id": "d8bdba34-0ac8-4c34-b8cd-5d1545ba50ff",
+                "type": "KPI",
+                "grants": [
+                    "view"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Most used app features",
+                "key": "474a5d64-4b6d-48ed-b513-5c44043febf1",
+                "id": "474a5d64-4b6d-48ed-b513-5c44043febf1",
+                "type": "KPI",
+                "grants": [
+                    "view"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "User Stats",
+                "key": "85c82941-f705-47dd-9827-c210461a5e05",
+                "id": "85c82941-f705-47dd-9827-c210461a5e05",
+                "type": "KPI",
+                "grants": [
+                    "view"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Account numbers",
+                "key": "da148086-cc59-4d57-b8ac-6b889b2c1852",
+                "id": "da148086-cc59-4d57-b8ac-6b889b2c1852",
+                "type": "KPI",
+                "grants": [
+                    "view"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Content updates (News)",
+                "key": "b92291bd-ae48-4251-9468-6dfc69955b78",
+                "id": "b92291bd-ae48-4251-9468-6dfc69955b78",
+                "type": "KPI",
+                "grants": [
+                    "view"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Content updates (Events)",
+                "key": "6cb0f554-5643-4698-860d-4b81d322b7cc",
+                "id": "6cb0f554-5643-4698-860d-4b81d322b7cc",
+                "type": "KPI",
+                "grants": [
+                    "view"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "News",
+        "key": "news-group",
+        "id": "8379d9a0-2e88-4ae3-a600-3b149bcdc723",
+        "resources": [
+            {
+                "name": "Total posted",
+                "key": "08c5e083-5221-413f-a666-c7bcaebe7f82",
+                "id": "08c5e083-5221-413f-a666-c7bcaebe7f82",
+                "type": "KPI",
+                "grants": [
+                    "view"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Content Editor",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Scheduled",
+                "key": "e98b094f-25ed-48b6-b37d-f144905cb7c4",
+                "id": "e98b094f-25ed-48b6-b37d-f144905cb7c4",
+                "type": "KPI",
+                "grants": [
+                    "view"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Content Editor",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Daily Views",
+                "key": "d4a4d762-133b-4a3a-9f6a-ec3d752bfac5",
+                "id": "d4a4d762-133b-4a3a-9f6a-ec3d752bfac5",
+                "type": "KPI",
+                "grants": [
+                    "view"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Content Editor",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "News",
+                "key": "news",
+                "id": "23beda26-5e2d-4b0b-81ad-48488cd6adfb",
+                "type": "CONTENT",
+                "grants": [
+                    "view",
+                    "edit",
+                    "delete"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view",
+                            "edit",
+                            "delete"
+                        ]
+                    },
+                    {
+                        "name": "Content Editor",
+                        "grants": [
+                            "view",
+                            "edit",
+                            "delete"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "Events",
+        "key": "events",
+        "id": "65c69c6b-4c51-432a-b4fe-87e4ac913e69",
+        "resources": [
+            {
+                "name": "Time",
+                "key": "time",
+                "id": "fb473af1-24a2-45f9-990e-177b2f5d7bd4",
+                "type": "CONTENT",
+                "grants": [
+                    "view"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Content Editor",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Total published",
+                "key": "b882d3c8-3eed-49cb-a0f3-47332921a478",
+                "id": "b882d3c8-3eed-49cb-a0f3-47332921a478",
+                "type": "KPI",
+                "grants": [
+                    "view"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Content Editor",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Scheduled",
+                "key": "1ed9daf2-ef14-4727-8f15-dc1f87175718",
+                "id": "1ed9daf2-ef14-4727-8f15-dc1f87175718",
+                "type": "KPI",
+                "grants": [
+                    "view"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Content Editor",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Subscription",
+                "key": "636324ef-ad59-49d8-8f6b-158118702f47",
+                "id": "636324ef-ad59-49d8-8f6b-158118702f47",
+                "type": "KPI",
+                "grants": [
+                    "view"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Content Editor",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Daily Views",
+                "key": "b1808d3f-8a9f-4298-b6fd-9a3a404c5333",
+                "id": "b1808d3f-8a9f-4298-b6fd-9a3a404c5333",
+                "type": "KPI",
+                "grants": [
+                    "view"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Content Editor",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Events",
+                "key": "events",
+                "id": "104cfe32-8ed3-4632-8743-40a51cc846ae",
+                "type": "CONTENT",
+                "grants": [
+                    "view",
+                    "edit",
+                    "delete"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view",
+                            "edit",
+                            "delete"
+                        ]
+                    },
+                    {
+                        "name": "Content Editor",
+                        "grants": [
+                            "view",
+                            "edit",
+                            "delete"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "Access Control",
+        "key": "user",
+        "id": "f65c1786-5370-41b7-ad7f-d8a1a7c7d6c5",
+        "resources": [
+            {
+                "name": "Okta",
+                "key": "okta",
+                "id": "95155643-7410-4747-bfcd-56c052dff863",
+                "type": "CONTENT",
+                "grants": [
+                    "view",
+                    "edit",
+                    "delete"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view",
+                            "edit",
+                            "delete"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Accounts",
+                "key": "accounts",
+                "id": "9ec145b1-4344-43de-a83e-bfd293a2af7b",
+                "type": "CONTENT",
+                "grants": [
+                    "view",
+                    "edit",
+                    "delete"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view",
+                            "edit",
+                            "delete"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Users",
+                "key": "users",
+                "id": "e22f20f7-cc15-4328-bae2-39bd033bb9ef",
+                "type": "CONTENT",
+                "grants": [
+                    "view",
+                    "edit",
+                    "delete"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view",
+                            "edit",
+                            "delete"
+                        ]
+                    },
+                    {
+                        "name": "Surveys Editor",
+                        "grants": [
+                        ]
+                    },
+                    {
+                        "name": "Content Editor",
+                        "grants": [
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Scopes",
+                "key": "scopes",
+                "id": "181031e0-60c2-4b2c-ab86-0daab0a4dd62",
+                "type": "CONTENT",
+                "grants": [
+                    "view",
+                    "edit"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view",
+                            "edit"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Organizations",
+                "key": "organizations",
+                "id": "08cca1d1-afe9-4cf6-b5ed-4c929dbd0d9f",
+                "type": "CONTENT",
+                "grants": [
+                    "view",
+                    "edit"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view",
+                            "edit"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Resources",
+                "key": "resources",
+                "id": "7cc765a2-822a-446a-ba34-42ef9b02c217",
+                "type": "CONTENT",
+                "grants": [
+                    "view",
+                    "edit"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view",
+                            "edit"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Groups",
+                "key": "groups",
+                "id": "6afbbaa5-d212-4820-bd52-7f9ed47c6652",
+                "type": "CONTENT",
+                "grants": [
+                    "view",
+                    "edit",
+                    "delete"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view",
+                            "edit",
+                            "delete"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "Survey",
+        "key": "survey",
+        "id": "995eddb0-2e9d-4a41-9b5c-d1320585fae8",
+        "resources": [
+            {
+                "name": "Survey",
+                "key": "survey",
+                "id": "02b4ec96-6c88-48c5-8111-40ae7830db9d",
+                "type": "CONTENT",
+                "grants": [
+                    "view",
+                    "edit"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view",
+                            "edit"
+                        ]
+                    },
+                    {
+                        "name": "Surveys Editor",
+                        "grants": [
+                            "view",
+                            "edit"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Last Survey Report",
+                "key": "b94a5c8e-f58b-4e86-a299-e5845cb3ea7c",
+                "id": "b94a5c8e-f58b-4e86-a299-e5845cb3ea7c",
+                "type": "KPI",
+                "grants": [
+                    "view"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Surveys Editor",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Survey Participation rate",
+                "key": "30e4cff0-2c99-459e-91a3-07d7f4f3cb95",
+                "id": "30e4cff0-2c99-459e-91a3-07d7f4f3cb95",
+                "type": "KPI",
+                "grants": [
+                    "view"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Surveys Editor",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Survey Sent",
+                "key": "surveySent",
+                "id": "04a6ae6a-7e8d-47c7-9b1b-d10a4ad774f9",
+                "type": "KPI",
+                "grants": [
+                    "view"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Surveys Editor",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Survey Completed",
+                "key": "surveyCompleted",
+                "id": "580d648a-6fd0-4f7f-b3a3-6eeb4e9903ac",
+                "type": "KPI",
+                "grants": [
+                    "view"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Surveys Editor",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Completition Rate",
+                "key": "completitionRate",
+                "id": "5ec9706a-bd16-4aaf-af42-91915e799e17",
+                "type": "KPI",
+                "grants": [
+                    "view"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Surveys Editor",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Average score (1-5)",
+                "key": "avgRating",
+                "id": "28e63f52-4174-443d-9d34-f069aca50aff",
+                "type": "KPI",
+                "grants": [
+                    "view"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Surveys Editor",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Average score (0-10)",
+                "key": "avgWideRating",
+                "id": "f7811a5b-16c6-4577-84fe-ff95380a5e5d",
+                "type": "KPI",
+                "grants": [
+                    "view"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Surveys Editor",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Organization breakdown by sub-division",
+                "key": "organizationSubdivision",
+                "id": "4834210a-42ed-4ad9-ae21-3e6d82e041b8",
+                "type": "KPI",
+                "grants": [
+                    "view"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Surveys Editor",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Organization breakdown by sub-division drop down",
+                "key": "organizationSubdivisionDropDown",
+                "id": "18b28824-23dd-4f8e-ad32-35444a54e884",
+                "type": "KPI",
+                "grants": [
+                    "view"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Surveys Editor",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Completition rate by sub-division and department",
+                "key": "organizationSubdivisionDetail",
+                "id": "b8f31170-8ea2-4bc0-8854-42e17a9bbd67",
+                "type": "KPI",
+                "grants": [
+                    "view"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Surveys Editor",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Participant rates by each Ship",
+                "key": "participantRatesByEachShip",
+                "id": "4f471d73-51ab-4cb8-aa07-125e02a5a1d7",
+                "type": "KPI",
+                "grants": [
+                    "view"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Completition rate by organization breakdown",
+                "key": "completitionRateByOrganization",
+                "id": "a8a1c993-3ffc-476e-b4de-683ba90526a2",
+                "type": "KPI",
+                "grants": [
+                    "view"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Surveys Editor",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Comparison over time",
+                "key": "comparisonOverTime",
+                "id": "75ae71de-3524-40d8-9dbe-8e5630140875",
+                "type": "KPI",
+                "grants": [
+                    "view"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Surveys Editor",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Comparison rate over time",
+                "key": "comparisonRateOverTime",
+                "id": "6196144e-452b-4081-a2f7-cabb5462ddcb",
+                "type": "KPI",
+                "grants": [
+                    "view"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Surveys Editor",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Participation rates by each Ship",
+                "key": "participationRatesByEachShip",
+                "id": "6ba79b5b-1e25-4826-9295-881a692950a4",
+                "type": "KPI",
+                "grants": [
+                    "view"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Score rate by question",
+                "key": "scoreRateByQuestion",
+                "id": "8810ae29-8eba-4a7b-a47e-9ce20be6517e",
+                "type": "KPI",
+                "grants": [
+                    "view"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Surveys Editor",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Score rate by question and Ship",
+                "key": "scoreRateByQuestionAndShip",
+                "id": "f671e622-d1fd-43df-9d8a-7bb8eeb5894d",
+                "type": "KPI",
+                "grants": [
+                    "view"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Surveys Editor",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Survey participant",
+                "key": "usersSurvey",
+                "id": "d9ac1267-0379-4250-8ebb-9c569f9789d5",
+                "type": "KPI",
+                "grants": [
+                    "view"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Score rate by question (comments)",
+                "key": "usersAnswers",
+                "id": "e91ca0d2-ade1-4065-9587-5db26719aea9",
+                "type": "KPI",
+                "grants": [
+                    "view"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "Host",
+        "key": "host",
+        "id": "6e7f4d10-72b8-4c40-8887-7aaff831f570",
+        "resources": [
+            {
+                "name": "Ship Location",
+                "key": "ship",
+                "id": "31b815c4-a38d-46b3-acf6-c3b1f526c1b9",
+                "type": "CONTENT",
+                "grants": [
+                    "view"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Balance",
+                "key": "balance",
+                "id": "49bffa82-dd7c-43d9-84bf-1a6897da958e",
+                "type": "CONTENT",
+                "grants": [
+                    "view"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Payslips",
+                "key": "payslips",
+                "id": "cf89677b-8819-4e5e-a79e-06155c8f00bf",
+                "type": "CONTENT",
+                "grants": [
+                    "view"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Engagements",
+                "key": "engagements",
+                "id": "a893e2f3-aad8-430a-bc3d-82ecd614623b",
+                "type": "CONTENT",
+                "grants": [
+                    "view",
+                    "edit"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view",
+                            "edit"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view",
+                            "edit"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Documents",
+                "key": "documents",
+                "id": "3f2a1c9e-4b7d-4e3f-9a1d-8c6f2b9d7e3a",
+                "type": "CONTENT",
+                "grants": [
+                    "view",
+                    "edit"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view",
+                            "edit"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view",
+                            "edit"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "File",
+                "key": "file",
+                "id": "28cbb82d-a858-4e1f-8695-cfb5a4e080a7",
+                "type": "CONTENT",
+                "grants": [
+                    "view"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "E-Learning",
+                "key": "learning",
+                "id": "4ef6afbf-ec54-4ce0-8d6c-acd51227e367",
+                "type": "CONTENT",
+                "grants": [
+                    "view"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Ipm",
+                "key": "ipm",
+                "id": "55ed67b5-2d71-41c6-aea7-ebb71512e5ad",
+                "type": "CONTENT",
+                "grants": [
+                    "view",
+                    "edit"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "ShipMoney",
+                "key": "ship-money",
+                "id": "5283aa81-4128-49f8-9889-0b5592e77c70",
+                "type": "CONTENT",
+                "grants": [
+                    "view",
+                    "edit"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view",
+                            "edit"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Notification",
+                "key": "notification",
+                "id": "6fa712a6-e8b5-4c55-bda1-3b6eb9fb36f3",
+                "type": "CONTENT",
+                "grants": [
+                    "view",
+                    "edit"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view",
+                            "edit"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Message",
+                "key": "message",
+                "id": "428058fa-c2bc-405c-9610-fcb562ed9516",
+                "type": "CONTENT",
+                "grants": [
+                    "view",
+                    "edit"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view",
+                            "edit"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Lms",
+                "key": "lms",
+                "id": "2d4c8ac2-5a2e-4f7e-92b4-740bfe173df4",
+                "type": "CONTENT",
+                "grants": [
+                    "view"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "Other",
+        "key": "other",
+        "id": "b063cfee-343a-4ab5-93b0-38a8418be41e",
+        "resources": [
+            {
+                "name": "Support Material",
+                "key": "support-material",
+                "id": "21f67275-4ae1-440a-9241-ea705d230434",
+                "type": "CONTENT",
+                "grants": [
+                    "view",
+                    "edit"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view",
+                            "edit"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Settings",
+                "key": "settings",
+                "id": "292f2c24-04b4-40a2-9f74-89f73c26d13f",
+                "type": "CONTENT",
+                "grants": [
+                    "view",
+                    "edit"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view",
+                            "edit"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Asset",
+                "key": "assets",
+                "id": "55821729-8b5f-417c-91bf-623ac2e8d0a4",
+                "type": "CONTENT",
+                "grants": [
+                    "view",
+                    "edit"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view",
+                            "edit"
+                        ]
+                    },
+                    {
+                        "name": "Surveys Editor",
+                        "grants": [
+                            "view"
+                        ]
+                    },
+                    {
+                        "name": "Content Editor",
+                        "grants": [
+                            "view",
+                            "edit"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Devices",
+                "key": "devices",
+                "id": "09a90b1f-cb83-48f6-9df4-7e3831dbad17",
+                "type": "CONTENT",
+                "grants": [
+                    "view",
+                    "edit"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view",
+                            "edit"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Constraints",
+                "key": "constraints",
+                "id": "83beafc9-8af6-4dbd-9ddc-14e20c15c684",
+                "type": "CONTENT",
+                "grants": [
+                    "view",
+                    "edit"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view",
+                            "edit"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Migration",
+                "key": "migration",
+                "id": "94296e07-f9b7-4656-8c18-e526c5461cdf",
+                "type": "CONTENT",
+                "grants": [
+                    "view",
+                    "edit"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "view",
+                            "edit"
+                        ]
+                    },
+                    {
+                        "name": "Viewer",
+                        "grants": [
+                            "view"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Sync",
+                "key": "sync",
+                "id": "ec4874f5-8b23-4b58-bdac-67d8ead3e06d",
+                "type": "CONTENT",
+                "grants": [
+                    "edit"
+                ],
+                "templates": [
+                    {
+                        "name": "Administrator",
+                        "grants": [
+                            "edit"
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

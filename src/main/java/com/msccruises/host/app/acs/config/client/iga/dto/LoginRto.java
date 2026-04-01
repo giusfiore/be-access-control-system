@@ -1,0 +1,15 @@
+package com.msccruises.host.app.acs.config.client.iga.dto;
+
+import lombok.AllArgsConstructor;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
+
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
+public class LoginRto {
+
+    private String authString;
+}

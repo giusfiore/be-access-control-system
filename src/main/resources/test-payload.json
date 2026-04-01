@@ -1,0 +1,111 @@
+
+{
+  "sub": "Front End",
+  "lastName": "End",
+  "firstName": "Front",
+  "email": "giuseppe.fiore@msccruisescrew.com",
+  "employeeId": 93060,
+  "jobName": "Bar Waiter",
+  "departmentName": "Food & Beverage + Hotel",
+  "subDepartmentName": "Bar",
+  "divisionName": "EXPLORA",
+  "subDivisionName": "Hotel",
+  "shipName": "Explora II",
+  "lastScheduledCheckIn": "2024-08-26",
+  "lastScheduledCheckOut": "2025-01-14",
+  "status": "ENGAGEMENT",
+  "userType": "HOST",
+  "clientType": "APP",
+  "clientSource": "WEB_APP",
+  "iss": "http://localhost:8081",
+  "aud": "acs",
+  "idp": "https://exploraidp.okta.com/oauth2/default",
+  "iat": 1726480838,
+  "exp": 1726488338,
+  "nbf": 1726480838,
+  "jti": "7c6e8342-134a-4564-97d4-8ce81c3615d4",
+  "ext-sub": "fioregi",
+  "ext-exp": "2026-08-26T00:00:00Z",
+  "uiBusinessUnit": "8FC1EA2D-0247-4CCD-869B-632714A3AF80",
+  "uiDivision": "b6e41411-3219-4857-b34f-e8bda2ea9e4b",
+  "uiDepartment": "323b43a5-a887-4142-acea-155f3b439492",
+  "uiSubDepartment": "3a1113ac-04c8-4050-a4f4-0a32eb135902",
+  "uiSubDivision": "2bbb0087-f935-4dda-b769-5ef6d8a0800b",
+  "uiShip": "f0e010cc-1b39-4ba5-ae03-4bb49f969654",
+  "uiJob": "f5a423fd-8614-4b3b-8f22-b6b35fbeffae",
+  "uiUser": "c3c225ea-9ce9-4931-914d-a4de09cc756a",
+  "uiEmployee": "CD703365-92F4-4027-A454-32A3470EE507",
+  "uiImage": "f1394de3-3753-4c0a-b38b-07de7750612c",
+  "actualEngagement": {
+    "uiShip": "46D5D4AF-E82C-4983-A4CC-A168B1A0CD40",
+    "shipName": "MSC Virtuosa",
+    "status": "ONBOARD",
+    "checkIn": "2023-11-27",
+    "checkOut": "2027-05-31"
+  },
+  "grants": [
+    {
+      "grant": "okta_view",
+      "organizationLevel": "BUSINESS_UNIT",
+      "uiItem": "417e1b5e-9f84-450c-ab49-01d03584d166"
+    },
+    {
+      "grant": "okta_edit",
+      "organizationLevel": "BUSINESS_UNIT",
+      "uiItem": "417e1b5e-9f84-450c-ab49-01d03584d166"
+    },
+    {
+      "grant": "okta_delete",
+      "organizationLevel": "BUSINESS_UNIT",
+      "uiItem": "417e1b5e-9f84-450c-ab49-01d03584d166"
+    },
+    {
+      "grant": "payslips_view",
+      "organizationLevel": "BUSINESS_UNIT",
+      "uiItem": "417e1b5e-9f84-450c-ab49-01d03584d166"
+    },
+    {
+      "grant": "balance_view",
+      "organizationLevel": "BUSINESS_UNIT",
+      "uiItem": "417e1b5e-9f84-450c-ab49-01d03584d166"
+    },
+    {
+      "grant": "ipm_view",
+      "organizationLevel": "BUSINESS_UNIT",
+      "uiItem": "417e1b5e-9f84-450c-ab49-01d03584d166"
+    },
+    {
+      "grant": "ipm_edit",
+      "organizationLevel": "BUSINESS_UNIT",
+      "uiItem": "417e1b5e-9f84-450c-ab49-01d03584d166"
+    },
+    {
+      "grant": "documents_view",
+      "organizationLevel": "BUSINESS_UNIT",
+      "uiItem": "417e1b5e-9f84-450c-ab49-01d03584d166"
+    },
+    {
+      "grant": "documents_edit",
+      "organizationLevel": "BUSINESS_UNIT",
+      "uiItem": "417e1b5e-9f84-450c-ab49-01d03584d166"
+    },
+    {
+      "grant": "engagements_edit",
+      "organizationLevel": "BUSINESS_UNIT",
+      "uiItem": "417e1b5e-9f84-450c-ab49-01d03584d166"
+    },
+    {
+      "grant": "engagements_view",
+      "organizationLevel": "BUSINESS_UNIT",
+      "uiItem": "417e1b5e-9f84-450c-ab49-01d03584d166"
+    }
+  ],
+  "scopes": [
+    {
+      "name": "Overall",
+      "uiScope": "e10cf11e-d5b9-46bc-a238-d74f76973b82",
+      "type": "ALL",
+      "isSelfShip": false
+    }
+  ]
+}

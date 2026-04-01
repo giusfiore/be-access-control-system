@@ -1,0 +1,358 @@
+############
+### INFO ###
+############
+info:
+  app:
+    name: '@project.name@'
+    description: '@project.description@'
+    version: '@project.version@'
+
+###################
+### FLOW REASON ###
+###################
+ui-flow-reason:
+  end-of-contract:
+    - 858CB749-3286-4075-A1BD-E44FF8B68A53 # End of contract
+    - 40E91424-705C-4419-820D-AEC4FA61600E # Disarmament
+    - F82E2C3A-63A9-42D2-8CBA-E0D08E743576 # Own request
+    - BF329856-7731-463D-80F5-0C3F193F57A6 # Compassionate leave  // todo wait for confirmation
+    - E13370B2-B9E1-451F-9C96-DC4522F184F1 # Rotation
+  dismissal:
+    - 459B2872-F39C-4967-8B46-647852FBB4C0 # Pregnancy
+    - 024F9E81-5A93-4144-837E-B272EADAC9BC # Demotion
+    - 6B88D639-A383-42CE-B1CB-74A7CE7D332B # Change Position
+    - 188A52F0-6DB7-448E-A43F-73FD84F9A4D6 # License
+    - D9ACB08D-CAB1-44D3-B097-3B34C3892B73 # Transhipment
+    - 201343EC-4DB7-4517-8A2F-728F011B8E79 # Death
+    - 6016EB46-3E52-4DC9-8BDC-7DF80350040B # Owner Request
+    - 2B886E0F-D1D3-4DA9-B620-43F49AC82C19 # Injury
+    - A427A18B-6BAD-4292-A44A-ABDD50D8DD56 # ND
+    - 1AB9F900-66B6-4B5D-8076-3A839AB3553E # Sickness
+    - 864779BA-F6D0-4F46-8460-5300D953061D # End of probation
+    - 6F89E029-3476-4418-9DB4-5780AE878B8E # Disciplinary
+    - 904F452C-D20A-4B74-944A-287B532AF0CE # Medical examination
+    - ADC3786F-2086-4AA0-96C9-22CC98314F2C # Promotion
+    - 22F17A20-6ECE-4E06-A1A0-049C4611E35B # Change of Contract
+    - 88D0595C-4230-4D12-AC72-CBC2232DC722 # Missing at sea
+    - A3BAA725-8AA2-451A-A5BF-87022BDDA5F3 # Desertion
+    - 02B190F0-44AA-4D48-BB38-EEC57158C6FA # Missing the ship
+    - 2D962B06-D921-47A4-8855-4B44C5CE2DC6 # Leave of absence 1
+    - 075FCAB7-7D88-4498-ACF3-F8B97E6C037C # Leave of absence 2
+    - 162EE324-68F8-4F75-8D6C-8C74999D9771 # Care Team
+    - E5427142-2ED5-4F78-8D85-6BDD7693220E # Own request without notice
+
+###############
+### LOGGIG ###
+###############
+logging:
+  level:
+    root: info
+    com.msccruises.host.app: info
+    com.azure: warn
+    io.lettuce: warn
+
+####################
+### ORCHESTRATOR ###
+####################
+url:
+  pelago:
+    ship-itinerary: ${P4P_GATEWAY}/ship-itinerary
+    travel: ${P4O_GATEWAY}/travel
+    skill: ${P4O_GATEWAY}/skill
+    commons: ${P4O_GATEWAY}/commons
+    processor: ${P4O_GATEWAY}/processor
+    crew: ${P4O_GATEWAY}/crew
+    accounting: ${P4O_GATEWAY}/accounting
+    scheduling: ${P4P_GATEWAY}/scheduling
+    staging-area: ${P4O_GATEWAY}/staging
+
+##############
+### TOMCAT ###
+##############
+server:
+  port: 8080
+  shutdown: graceful
+  max-http-request-header-size: 1MB
+  compression:
+    enabled: true
+    mime-types: application/json
+  http2:
+    enabled: true
+
+##################
+### MONITORING ###
+##################
+management:
+  metrics:
+    enable:
+      all: true
+    tags:
+      application: ${info.app.name}
+      version: ${info.app.version}
+  endpoints:
+    jmx:
+      exposure:
+        include: "health,info"
+    web:
+      exposure:
+        include: "health,info,prometheus"
+  endpoint:
+    health:
+      show-components: always
+      show-details: always
+      probes:
+        enabled: true
+      group:
+        readiness:
+          include: readinessState
+        liveness:
+          include: livenessState,redis
+
+################
+### HOST APP ###
+################
+host-app:
+  app-name: ${info.app.name}
+  description: ${info.app.description}
+  version: ${info.app.version}
+  notification:
+    mail:
+      mail-templates:
+        - id: "verification-code"
+          subject-file-name: "verification-code/subject.ftlh"
+          body-file-name: "verification-code/body.ftlh"
+        - id: "wrong-birthdate"
+          subject-file-name: "wrong-birthdate/subject.ftlh"
+          body-file-name: "wrong-birthdate/body.ftlh"
+      attachments:
+        - id: "msc-logo"
+          binary: false
+          embedded-image: true
+          file-type: "application/"
+          filePath: "msc-logo.png"
+  location:
+    boarding:
+      lower: P5D
+      upper: P0D
+    landing:
+      lower: P5D
+      upper: P2D
+    emergency-numbers:
+      - uiBusinessUnit: 8FC1EA2D-0247-4CCD-869B-632714A3AF80
+        number: "+39 012 345 67 89"
+      - uiBusinessUnit: 417E1B5E-9F84-450C-AB49-01D03584D166
+        number: "+39 012 345 67 89"
+  password-reset:
+    iga-batch:
+      start: 00:00
+      duration: PT5H10M
+      time-zone: Europe/Rome
+    verification-code:
+      window-size: PT30M
+      maxAttempts: 3
+    generic-rate-limit:
+      window-size: PT60M
+      maxAttempts: 15
+    wrong-birth-date:
+      rate-limit:
+        window-size: PT10M
+        maxAttempts: 3
+      exponential-curve:
+        initial-delay: PT30S
+        max-delay: PT25M
+        growth-factor: 2.1
+
+  jobs:
+    integration: true
+
+  cache:
+    caches:
+      - name: agency
+        ttl: PT24H
+        class-fqn: com.msccruises.host.app.acs.config.client.pelago.travel.dto.AgencyResponse
+      - name: spt
+        ttl: PT2H
+        class-fqn: com.msccruises.host.app.acs.config.client.pelago.ship_itinerary.dto.ShipItinerarySearchResponse
+      - name: languages
+        ttl: PT24H
+        class-fqn: com.msccruises.host.app.acs.config.client.pelago.skill.dto.SkillResponse
+      - name: ports
+        ttl: PT24H
+        class-fqn: com.msccruises.host.app.acs.config.client.pelago.commons.dto.PortDto
+      - name: policy
+        ttl: PT15M
+        class-fqn: com.msccruises.host.app.acs.entities.policy.UserPolicy
+
+  authorization-server:
+    jwk:
+      key-id: ${JWK_KEY_ID}
+      public-key: ${JWK_PUBLIC_KEY}
+      private-key: ${JWK_PRIVATE_KEY}
+      curve: ${JWK_KEY_CURVE:P-256}
+      keyAlgorithm: ${JWK_KEY_ALGORITHM:EC}
+      signature-algorithm: ${JWK_SIGNATURE_ALGORITHM:ES256}
+
+  resource-server:
+    audience: ${MS_NAME}
+    issuer-uri: ${ACS_URL}
+    public-key: ${JWK_PUBLIC_KEY}
+    key-algorithm: ${JWK_KEY_ALGORITHM:EC}
+    signature-algorithm: ${JWK_SIGNATURE_ALGORITHM:ES256}
+
+  clients:
+    enabled: true
+    registrations:
+      pelago:
+        enabled: true
+        name: pelago
+        client-id: ${PELAGO_APP_ID}
+        secret: ${PELAGO_APP_SECRET_VALUE}
+        scope: ${PELAGO_APP_SCOPE}
+        issuer-uri: https://login.microsoftonline.com/${PELAGO_TENANT_ID}/v2.0
+        token-uri: https://login.microsoftonline.com/${PELAGO_TENANT_ID}/oauth2/v2.0/token
+        jwk-set-uri: https://login.microsoftonline.com/${PELAGO_TENANT_ID}/discovery/v2.0/keys
+        authorization-uri: https://login.microsoftonline.com/${PELAGO_TENANT_ID}/oauth2/v2.0/authorize
+      okta:
+        enabled: true
+        name: okta
+        client-id: ${MULESOFT_PER_OKTA_CLIENT_CREDENTIALS_ID}
+        secret: ${MULESOFT_PER_OKTA_CLIENT_CREDENTIALS_SECRET}
+        scope: mulescope
+        issuer-uri: ${MULESOFT_PER_OKTA_AUTH_SERVER_URI}
+        token-uri: ${MULESOFT_PER_OKTA_AUTH_SERVER_URI}/token
+        jwk-set-uri: ${MULESOFT_PER_OKTA_AUTH_SERVER_URI}/keys
+        authorization-uri: ${MULESOFT_PER_OKTA_AUTH_SERVER_URI}/authorize
+      host-app:
+        enabled: true
+        name: host-app
+        client-id: ${HOST_APP_OKTA_CLIENT_CREDENTIALS_ID}
+        secret: ${HOST_APP_OKTA_CLIENT_CREDENTIALS_SECRET}
+        scope: mulescope
+        issuer-uri: ${EXPLORA_AUTH_SERVER_URI}
+        token-uri: ${EXPLORA_AUTH_SERVER_URI}/v1/token
+        jwk-set-uri: ${EXPLORA_AUTH_SERVER_URI}/v1/keys
+        authorization-uri: ${EXPLORA_AUTH_SERVER_URI}/v1/authorize
+      iga:
+        auth-string: Module=${IGA_MODULE};User=${IGA_USER};Password=${IGA_PASSWORD}
+        login-uri: ${IGA_BASE_URL}/auth/apphost
+      other:
+        - enabled: true
+          name: entra-integration
+          client-id: ${ENTRA_INTEGRATION_CLIENT_ID:282c169d-28b7-4655-8808-e947fb6b79c9}
+          secret: ${ENTRA_INTEGRATION_CLIENT_SECRET:1X98Q~2apXN44dVnBhvXKPohIgapOoeV-6AdoaUu}
+          scope: https://graph.microsoft.com/.default
+          issuer-uri: https://login.microsoftonline.com/${PELAGO_TENANT_ID}/oauth2/v2.0
+          token-uri: https://login.microsoftonline.com/${PELAGO_TENANT_ID}/oauth2/v2.0/token
+          jwk-set-uri: https://login.microsoftonline.com/${PELAGO_TENANT_ID}/oauth2/v2.0/keys
+          authorization-uri: https://login.microsoftonline.com/${PELAGO_TENANT_ID}/oauth2/v2.0/authorize
+  okta:
+    group:
+      app: ${OKTA_APP_GROUP}
+      admin: ${OKTA_ADMIN_GROUP}
+      dashboard: ${OKTA_DASHBOARD_GROUP}
+      host: ${OKTA_HOST_GROUP}
+      explora-journeys: ${OKTA_EXPLORA_JOURNEYS_GROUP}
+
+  swagger:
+    enabled: true
+    servers:
+      - name: local
+        url: http://localhost:${server.port}
+        description: Local server
+      - name: uat
+        url: https://hostapp-api.uat.pelago.msccruises.com
+        description: Uat server
+
+  logging:
+    include-query-string: true
+    include-client-info: false
+    include-payload: true
+    max-payload-length: 1000
+    include-headers: false
+    disabled-endpoint:
+      - /v3/api-docs.*
+      - /swagger-ui.*
+      - /actuator.*
+      - /info/.*
+
+######################
+### CONSUMER_GROUP ###
+######################
+consumer-group: host-app-acs
+load-balancing-type: BALANCED
+enabled-consumers:
+  employee: true
+  resource-item: true
+  candidate: true
+  contact-info: true
+  ipm: true
+  crew-contract: true
+  disembarkation-letter: true
+
+##############
+### SPRING ###
+##############
+spring:
+  main:
+    banner-mode: off
+  jmx:
+    enabled: true
+  servlet:
+    multipart:
+      enabled: on
+      max-file-size: ${MAX_FILE_SIZE}
+      max-request-size: ${MAX_REQUEST_SIZE}
+
+  batch:
+    job:
+      enabled: false
+    jdbc:
+      initialize-schema: never
+      table-prefix: BATCH_
+
+  ###################
+  ### SPRING DATA ###
+  ###################
+  data:
+    redis:
+      client-type: lettuce
+      host: ${HOST_APP_REDIS_HOST}
+      port: ${HOST_APP_REDIS_PORT}
+      password: ${HOST_APP_REDIS_SECRET}
+      database: ${HOST_APP_REDIS_DATABASE}
+      repositories:
+        enabled: false
+      ssl:
+        enabled: true
+    mongodb:
+      uri: ${AZURE_COSMOS_MONGO_PROTOCOL}://${AZURE_COSMOS_MONGO_USERNAME}:${AZURE_COSMOS_MONGO_SECRET:}@${AZURE_COSMOS_MONGO_HOST}${AZURE_COSMOS_MONGO_CONNECTION_PARAMS}
+      database: ${AZURE_COSMOS_ACS_MONGO_DB}
+      dashboard: ${AZURE_COSMOS_DASHBOARD_MONGO_DB}
+      uuid-representation: standard
+      auto-index-creation: true
+      orchestrator: ${AZURE_COSMOS_ORCHESTRATOR_MONGO_DB}
+  datasource:
+    url: jdbc:sqlserver://${MSSQL_HOST}:${MSSQL_PORT};databaseName=${ACS_DB_NAME}
+    username: ${MSSQL_ACS_USER}
+    password: ${MSSQL_ACS_PASSWORD}
+    driver-class-name: com.microsoft.sqlserver.jdbc.SQLServerDriver
+
+##############
+### EVENTS ###
+##############
+msc:
+  hr:
+    event:
+      consumer:
+        enabled: true
+      producer:
+        enabled: false
+      error-handler:
+        mongo:
+          enabled: true
+        logging:
+          enabled: true
+      blob-storage:
+        connection-string: DefaultEndpointsProtocol=https;AccountName=${HR_MESSAGING_CONFIGURATION_ACCOUNT_NAME};AccountKey=${HR_MESSAGING_CONFIGURATION_ACCOUNT_SECRET};EndpointSuffix=core.windows.net;
+        connection-info-blob: ${HR_MESSAGING_CONFIGURATION_BLOB}
+        container-name: ${HR_MESSAGING_CONFIGURATION_CONTAINER}

@@ -1,0 +1,68 @@
+domain: http://localhost:${server.port}
+
+load-balancing-type: GREEDY
+consumer-group: $Default
+enabled-consumers:
+  employee: false
+  resource-item: false
+  candidate: false
+  contact-info: false
+  ipm: false
+  crew-contract: false
+  disembarkation-letter: false
+
+logging:
+  level:
+    org.springframework.data.mongodb.core.MongoTemplate: DEBUG
+
+server:
+  port: 8081
+  shutdown: immediate
+
+host-app:
+  environment: local
+  resource-server:
+    custom-payload-path: test-payload.json
+
+  jobs:
+    integration: false
+
+  metrics:
+    client:
+      use-mock-client: false
+
+  cache:
+    caches:
+      - name: agency
+        ttl: PT1S
+        class-fqn: com.msccruises.host.app.acs.config.client.pelago.travel.dto.AgencyResponse
+      - name: spt
+        ttl: PT1S
+        class-fqn: com.msccruises.host.app.acs.config.client.pelago.ship_itinerary.dto.ShipItinerarySearchResponse
+      - name: languages
+        ttl: PT1S
+        class-fqn: com.msccruises.host.app.acs.config.client.pelago.skill.dto.SkillResponse
+      - name: ports
+        ttl: PT1S
+        class-fqn: com.msccruises.host.app.acs.config.client.pelago.commons.dto.PortDto
+      - name: policy
+        ttl: PT1S
+        class-fqn: com.msccruises.host.app.acs.entities.policy.UserPolicy
+
+  notification:
+    mail:
+      mail-templates:
+        - id: "verification-code"
+          subject-file-name: "verification-code/subject.ftlh"
+          body-file-name: "verification-code/body.ftlh"
+        - id: "wrong-birthdate"
+          subject-file-name: "wrong-birthdate/subject.ftlh"
+          body-file-name: "wrong-birthdate/body.ftlh"
+          static-recipients:
+            - "amrito.verrelli@emeal.nttdata.com"
+
+spring:
+  quartz:
+    job-store-type: memory
+    properties:
+      org.quartz.jobStore.class: org.quartz.simpl.RAMJobStore
