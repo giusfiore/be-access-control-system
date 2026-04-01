@@ -238,8 +238,8 @@ host-app:
       other:
         - enabled: true
           name: entra-integration
-          client-id: ${ENTRA_INTEGRATION_CLIENT_ID:282c169d-28b7-4655-8808-e947fb6b79c9}
-          secret: ${ENTRA_INTEGRATION_CLIENT_SECRET:1X98Q~2apXN44dVnBhvXKPohIgapOoeV-6AdoaUu}
+          client-id: ${ENTRA_INTEGRATION_CLIENT_ID}
+          secret: ${ENTRA_INTEGRATION_CLIENT_SECRET}
           scope: https://graph.microsoft.com/.default
           issuer-uri: https://login.microsoftonline.com/${PELAGO_TENANT_ID}/oauth2/v2.0
           token-uri: https://login.microsoftonline.com/${PELAGO_TENANT_ID}/oauth2/v2.0/token
